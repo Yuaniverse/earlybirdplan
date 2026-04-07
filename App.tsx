@@ -47,7 +47,11 @@ const RootNavigator = () => {
   );
 };
 
+import { useYearlyReminder } from './src/hooks/useYearlyReminder';
+
 export default function App() {
+  useYearlyReminder();
+
   return (
     <EventProvider>
       <RootNavigator />

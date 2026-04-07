@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "早鳥計畫",
+    "name": "提早準備",
     "slug": "earlybirdplan",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -28,6 +28,18 @@
     },
     "plugins": [
       "@react-native-community/datetimepicker"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "6e945871-9ca5-464f-b0d8-e4f278655712"
+      }
+    },
+    "owner": "esp0213",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/6e945871-9ca5-464f-b0d8-e4f278655712"
+    }
   }
 }
